@@ -1,4 +1,31 @@
-# Digital-Complaint-System
+# 💻 Digital Complaint Management System
+
+## 📘 Overview
+The **Digital Complaint Management System (DCMS)** is a Java-based web application designed to streamline the process of submitting, managing, and resolving complaints within an institution.  
+It provides dedicated dashboards for students, admins, and department staff — ensuring efficient handling, transparency, and accountability.
+
+---
+
+## 🚀 Features
+- 🧑‍🎓 **Student Portal:** File and track complaints easily.  
+- 🧑‍💼 **Admin Dashboard:** Manage users, assign complaints, and monitor resolution rates.  
+- 🏢 **Department Dashboards:** Each department can view and resolve assigned complaints.  
+- 📊 **Analytics:** View complaint statistics and status reports with charts.  
+- 🔐 **Secure Login:** Authentication for students, departments, and admins.  
+- ⚙️ **Auto Department Routing:** Complaints are automatically sent to the relevant department.
+
+---
+
+## 🧱 Technology Stack
+| Component | Technology |
+|------------|-------------|
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Java 11 (Spring Boot) |
+| Database | MySQL (via XAMPP Server) |
+| Build Tool | Maven |
+| IDE | IntelliJ IDEA / Eclipse |
+| Connector | MySQL Connector (mysql-connector-j-9.4.0) |
+
 ---
 
 ## 🗂️ Project Folder Structure
